@@ -1,1 +1,3 @@
-Welcome to the sinatra wiki!
+Welcome to the Sinatra wiki!
+
+This is project of Russian team "2510". All wiki pages are written in Russian yet, and it won't be changed in the nearest future. Sorry if you are English-speaking.
